@@ -241,6 +241,15 @@ export function pluralizeNights(value: number) {
   return "ночей";
 }
 
+export function formatChildAgeLabel(age: number | null | undefined): string {
+  if (typeof age !== "number" || !Number.isFinite(age)) {
+    return "Укажите возраст";
+  }
+
+  const ageWord = pluralizeByCount(age, ["год", "года", "лет"]);
+  return `${age} ${ageWord}`;
+}
+
 export function resolveOfferHref(params: {
   redirectionUrl?: string;
   queryParam?: string;

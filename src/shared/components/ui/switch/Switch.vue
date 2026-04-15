@@ -7,7 +7,7 @@ import {
   SwitchThumb,
   useForwardPropsEmits,
 } from "reka-ui"
-import { cn } from '@/shared/lib/utils'
+import { cn } from 'shared/lib/utils'
 
 const props = defineProps<SwitchRootProps & { class?: HTMLAttributes["class"] }>()
 

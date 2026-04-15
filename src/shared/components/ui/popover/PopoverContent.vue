@@ -7,7 +7,7 @@ import {
   PopoverPortal,
   useForwardPropsEmits,
 } from "reka-ui"
-import { cn } from '@/shared/lib/utils'
+import { cn } from 'shared/lib/utils'
 
 defineOptions({
   inheritAttrs: false,

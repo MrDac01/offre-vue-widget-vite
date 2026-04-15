@@ -2,9 +2,9 @@
 import type { TooltipContentEmits, TooltipContentProps } from "reka-ui"
 import type { HTMLAttributes } from "vue"
 import { reactiveOmit } from "@vueuse/core"
-import { useOffreThemeClass } from "@/shared/lib/offre-theme"
+import { useOffreThemeClass } from "shared/lib/offre-theme"
 import { TooltipArrow, TooltipContent, TooltipPortal, useForwardPropsEmits } from "reka-ui"
-import { cn } from '@/shared/lib/utils'
+import { cn } from 'shared/lib/utils'
 
 defineOptions({
   inheritAttrs: false,

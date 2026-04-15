@@ -28,7 +28,7 @@ function increment() {
 
 <template>
   <div class="offre-offer-guests-stepper">
-    <span class="offre-offer-guests-stepper__label">{{ label }}</span>
+    <span class="offre-offer-guests-stepper__label text-[12px]">{{ label }}</span>
     <div class="offre-offer-guests-stepper__controls">
       <button
         type="button"
@@ -36,16 +36,16 @@ function increment() {
         :disabled="decrementDisabled"
         @click="decrement"
       >
-        <MinusIcon class="size-4" />
+        <MinusIcon class="size-2.5" />
       </button>
-      <span class="offre-offer-guests-stepper__value">{{ modelValue }}</span>
+      <span class="offre-offer-guests-stepper__value text-[12px]">{{ modelValue }}</span>
       <button
         type="button"
         class="offre-offer-guests-stepper__button"
         :disabled="incrementDisabled"
         @click="increment"
       >
-        <PlusIcon class="size-4" />
+        <PlusIcon class="size-2.5" />
       </button>
     </div>
   </div>
@@ -73,16 +73,15 @@ function increment() {
 
 .offre-offer-guests-stepper__button {
   align-items: center;
-  background: transparent;
-  border: 1px solid var(--offre-color-control-border);
+  background-color: #F5F5F5;
   border-radius: 8px;
   color: #262626;
   cursor: pointer;
   display: inline-flex;
-  height: 26px;
+  height: 24px;
   justify-content: center;
   transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
-  width: 26px;
+  width: 24px;
 
   &:hover:not(:disabled) {
     background-color: transparent;

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import {Select, SelectContent, SelectItem, SelectTrigger, SelectValue} from "@/shared/components/ui/select";
+import {Select, SelectContent, SelectItem, SelectTrigger, SelectValue} from "ui/select";
 import type {OffreControlOption} from "offre/types";
 
 interface Props {

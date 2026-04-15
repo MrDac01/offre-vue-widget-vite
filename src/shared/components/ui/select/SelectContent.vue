@@ -3,9 +3,9 @@ import type {SelectContentEmits, SelectContentProps} from "reka-ui"
 import {SelectContent, SelectPortal, SelectViewport, useForwardPropsEmits,} from "reka-ui"
 import type {HTMLAttributes} from "vue"
 import {reactiveOmit} from "@vueuse/core"
-import {useOffreThemeClass} from "@/shared/lib/offre-theme"
-import {cn} from '@/shared/lib/utils'
-import {SelectScrollDownButton, SelectScrollUpButton} from "."
+import {useOffreThemeClass} from "shared/lib/offre-theme"
+import {cn} from 'shared/lib/utils'
+import {SelectScrollDownButton, SelectScrollUpButton} from "./index"
 
 defineOptions({
   inheritAttrs: false,

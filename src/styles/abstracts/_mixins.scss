@@ -1,5 +1,5 @@
 @use "sass:map";
-@use "./breakpoints" as *;
+@use "breakpoints" as *;
 
 @mixin media-up($point) {
   $value: map.get($breakpoints, $point);
